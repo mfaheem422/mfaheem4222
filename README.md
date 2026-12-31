@@ -5,6 +5,8 @@
 ### Founder & CEO, Statsware Technologies
 **Statistician | Biostatistician | Statistics Lecturer**
 
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=800&color=0B8595&center=true&vCenter=true&width=600&lines=Biostatistician+%26+Statistics+Lecturer;Meta-Analysis+%26+Evidence+Synthesis;Predictive+Modeling+in+Healthcare;Founder+%26+CEO%2C+Statsware+Technologies" alt="Biostatistician, Statistics Lecturer, Founder and CEO of Statsware Technologies" />
+
 ![Views](https://komarev.com/ghpvc/?username=mfaheem422&color=e6b422&label=VIEWS)
 ![Open](https://img.shields.io/badge/Open%20for-Consulting%20%26%20Collaboration-0b5563)
 
@@ -29,6 +31,21 @@ I am a statistician and early-career researcher trained in biostatistics, epidem
 | Systematic reviews & meta-analysis | Regression & inference | Probability |
 | Random-effects & subgroup analysis | Prevalence estimation | Regression analysis |
 | Funnel plots & Egger's test | Reproducible workflows | Applied statistics |
+
+## 🏢 Statsware Technologies
+
+A consulting and training venture serving clients in Pakistan and internationally.
+
+| 🧬 Biostatistics | 💻 Data Science | 🏥 Healthcare Analytics |
+|:---:|:---:|:---:|
+| **🔎 Research Consulting** | **🎓 Academic Mentoring** | **📚 Training** |
+
+## 🔄 How I Work
+
+```mermaid
+flowchart LR
+    A[Research Question] --> B[Study Design] --> C[Data Cleaning] --> D[Statistical Analysis] --> E[Clear Reporting]
+```
 
 ## 🛠️ Technical Stack
 
@@ -72,5 +89,15 @@ Cross-sectional study of 200 participants using chi-square tests and logistic re
 ## 📜 Certifications
 
 Introduction to Data Science · Data Science and ML · Python ka Chilla for Data Science · R with Aammar · Python Basics for Data Science · AI & Data Science Mentorship Program (6 months)
+
+## 📈 GitHub Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=mfaheem422&theme=transparent&hide_border=true&ring=E6B422&fire=E6B422&currStreakLabel=0B8595" alt="GitHub streak" />
+
+### 🤝 Have a research question or dataset? [Let's talk](mailto:faheemgg7866@gmail.com)
+
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b5563,100:e6b422&height=100&section=footer" width="100%" />
